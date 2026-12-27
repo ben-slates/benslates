@@ -24,7 +24,9 @@ styles.css                  Responsive visual system and reduced-motion behavior
 app.js                      Navigation, terminal, filters, GitHub metadata, previews
 public/images/profile/      Optimized WebP portfolio portraits
 public/resume/resume.pdf    Existing resume (source copy remains at repository root)
-public/icons/favicon.svg    BAS favicon
+public/icons/               Uploaded BAS logo, favicon, touch, PWA, and maskable icons
+manifest.webmanifest        Installable PWA metadata
+service-worker.js           Offline cache for core portfolio assets
 certs/                      Existing learning certificates
 graph.html                  Existing interactive knowledge graph
 ```
@@ -34,7 +36,8 @@ The root source portraits are preserved. `hero.webp` derives from the transparen
 ## Integrations and known limits
 
 - Public repository metadata is fetched directly from GitHub's unauthenticated API, cached in browser storage for six hours, and limited to the seven selected owned repositories. A local verified-link fallback is rendered if the API is unavailable. No token is used or exposed.
-- Live website previews are actual lazy-loaded iframe content. Sites can deny framing using CSP or `X-Frame-Options`; the portfolio does not bypass those restrictions, and each site has a direct link.
+- Websites are shown in a responsive table with direct links. No embedded previews or iframe permissions are used.
+- The PWA manifest and service worker enable installation and an offline fallback for the cached portfolio, portraits, icons, and resume. HTTPS (or localhost for development) is required for service workers.
 - Contact is an honest `mailto:` alternative. No message-delivery backend is configured, so the site does not claim to submit or deliver form messages.
 - The original static-site deployment has no server runtime. Contact API, server-side rate limiting, and host-level response headers beyond the included Netlify-style `_headers` require deployment infrastructure.
 
@@ -46,6 +49,7 @@ No framework build or dependency audit applies because this project has no packa
 
 - Website: <https://benslates.xyz>
 - GitHub: <https://github.com/ben-slates>
-- LinkedIn: <https://linkedin.com/in/ben-slates>
+- LinkedIn: <https://www.linkedin.com/in/ʙᴇɴᴊᴀᴍɪɴ-ᴀɴᴅʀᴇᴡ-ꜱʟᴀᴛᴇꜱ-a2a0b7213/>
+- Discord: <https://discord.com/users/855313876983611439>
 - Email: <hello@benslates.xyz>
 - Built websites: <https://quizclubuaf.online>, <https://rynexsecurity.com>, <https://atiuaf.com>

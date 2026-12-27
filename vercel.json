@@ -18,7 +18,7 @@
         { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' mailto:; img-src 'self' data: https://avatars.githubusercontent.com; font-src 'self' https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'sha256-5GZRyjdodMwRtxnd6rIr+BeQqxjtaxO7D1ZTnrWOIb8=' 'sha256-HgSmmxlkk8w8ssV1EzU4Kpc/VHUQzjilZfV/9cKAfk0='; connect-src 'self' https://api.github.com; frame-src https://quizclubuaf.online https://www.quizclubuaf.online https://rynexsecurity.com https://www.rynexsecurity.com https://atiuaf.com https://www.atiuaf.com; frame-ancestors 'self'; upgrade-insecure-requests"
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' mailto:; img-src 'self' data: https://avatars.githubusercontent.com; font-src 'self' https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'sha256-5MLGpj6G7ityuzH37LCwwUZISqVUwkC4diyyu4CpkyY=' 'sha256-HgSmmxlkk8w8ssV1EzU4Kpc/VHUQzjilZfV/9cKAfk0='; connect-src 'self' https://api.github.com; worker-src 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
         }
       ]
     }
