@@ -14,7 +14,7 @@ Open <http://localhost:8080>. External Google Fonts and the public GitHub API ar
 
 ## Deploy
 
-Deploy the repository as a static site with `index.html` as the entry point. The included `_headers` uses Netlify-style syntax and provides a restrictive Content Security Policy and baseline security headers. For other hosts, translate those headers into the host's configuration. Enable HSTS only after HTTPS is confirmed for the deployment and all relevant subdomains. Update the canonical URLs, OG URLs, sitemap, and CSP frame allowlist if the production domain or website previews change.
+Deploy the repository root as a static site. `vercel.json` explicitly publishes the root directory, routes `/` to `index.html`, and sets security headers. The included `_headers` supplies equivalent Netlify-style headers. In Vercel, set **Root Directory** to the directory containing `index.html` (the repository root), use the **Other** framework preset, and leave the build command empty. Enable HSTS only after HTTPS is confirmed for the deployment and all relevant subdomains. Update the canonical URLs, OG URLs, sitemap, and CSP frame allowlist if the production domain or website previews change.
 
 ## Structure
 
