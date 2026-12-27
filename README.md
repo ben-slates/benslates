@@ -1,261 +1,51 @@
-<div align="center">
+# Benjamin Andrew Slates — Portfolio
 
-# benslates -- Cyberdeck Portfolio OS
+A responsive, static personal portfolio for Benjamin Andrew Slates. It uses semantic HTML, CSS, and a small vanilla JavaScript file; no package installation or build step is required.
 
-### Benjamin Andrew Slates
-<b>Red Team • Offensive Security • Security Research</b>
+## Run locally
 
-<p align="center">
-  <a href="https://benslates.xyz"><img src="https://img.shields.io/badge/Live_Site-benslates.xyz-ff2a6d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"></a>
-  <a href="https://benslates.xyz"><img src="https://img.shields.io/badge/Specialization-Red_Teaming-9d4edd?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Offensive Security"></a>
-  <a href="https://linkedin.com/in/ben-slates"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-00f5a0?style=for-the-badge" alt="License: MIT"></a>
-  <a href="https://github.com/ben-slates"><img src="https://img.shields.io/badge/GitHub-ben--slates-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
-
-<p align="center">
-  <b>A unified responsive Cyberdeck portfolio featuring instant access across desktop and mobile, interactive project showcases, sleek obsidian cyber aesthetics, and an on-demand cyber terminal console.</b>
-</p>
-
-<p align="center">
-  <a href="#built-security-tools--repositories">Tools &amp; Repositories</a> •
-  <a href="#executive-profile">Profile</a> •
-  <a href="#core-specializations">Specializations</a> •
-  <a href="#featured-engineering--research-projects">Projects</a> •
-  <a href="#security-arsenal--tooling">Arsenal</a> •
-  <a href="#tech--languages-stack">Tech Stack</a> •
-  <a href="#dual-experience-architecture">Architecture</a> •
-  <a href="#certifications--verified-labs">Certifications</a> •
-  <a href="#quick-start-local-setup">Quick Start</a> •
-  <a href="#contact">Contact</a>
-</p>
-
----
-
-</div>
-
-## Live Website
-
-Access the production deployment directly at:  
-**[https://benslates.xyz](https://benslates.xyz)**
-
----
-
-
-
-## Executive Profile
-
-Computer Science researcher specializing in **Red Teaming, Offensive Security Architecture, and Low-Level Exploit Development**.
-
-I build offensive security tools from the ground up, dissect and recreate adversarial attack vectors, and construct robust, ToS-compliant software integrations.
-
-- **Primary Focus**: Active Directory internals, Kerberos manipulation, C2 telemetry, binary reversing, and evasive client-side mods.
-- **Current Research**: Distributed multi-platform architectures, AV/EDR evasion mechanics, and real-time audio/network stream engineering.
-
----
-
-## Core Specializations
-
-```
-┌──[ Red Team & Adversarial Operations ]
-│   ├── Active Directory: Kerberoasting, AS-REP Roasting, Shadow Credentials, gMSA Key Extraction
-│   ├── Infrastructure: C2 Framework Design, Domain Dominance, Pivoting & Lateral Movement
-│   └── Network Attacks: DNS Tunneling, Rogue AP Infrastructure, MITM Telemetry Manipulation
-│
-└──[ Engineering & Systems Architecture ]
-    ├── Languages: Rust, Go, Python, TypeScript, C, x86/x64 Assembly, Modern Bash
-    ├── Mod Engineering: Electron App Patching, Web Audio DSP, Dynamic Buffer Normalization
-    └── Security Automation: ML-powered CVE Triaging, Custom Protocol Dissectors, Automated Threat Auditing
-```
-
----
-
-## Built Security Tools & Repositories
-
-| Project | Domain | Architecture & Highlights |
-| :--- | :--- | :--- |
-| **[mdread](https://github.com/ben-slates/mdread)** | CLI & Markdown Tooling | Fast, clutter-free CLI Markdown reader with instant one-click command copying to your system clipboard |
-| **[BEN_C2](https://github.com/ben-slates/BEN_C2)** | Command & Control | Asynchronous post-exploitation C2 server engineered with Rust performance core and Python API orchestration |
-| **[discord-voice-notes](https://github.com/ben-slates/discord-voice-notes)** | Client Modding & Audio DSP | Native Opus 64kbps recording engine, Base64 waveform generation, 83 Full HD glass themes, real-time theme search, and large file bypass |
-| **[CVE-2026-31431-Exploit](https://github.com/ben-slates/CVE-2026-31431-Exploit)** | Exploit Development | Vulnerability research, memory analysis, and weaponized proof-of-concept exploitation suite |
-| **[CVE-2024-37054](https://github.com/ben-slates/CVE-2024-37054)** | Vulnerability Research | Technical analysis, payload structuring, and environment reproductive attack demonstration |
-| **[gmsa-aes-key-extractor](https://github.com/ben-slates/gmsa-aes-key-extractor)** | Active Directory Security | Group Managed Service Account (gMSA) cryptographic AES key extraction and offline ticket forged decryption |
-| **[CVE-FINDER](https://github.com/ben-slates/CVE-FINDER)** | Threat Intelligence & ML | ML-powered CVE vulnerability intelligence platform with 15+ years of NVD historical records & real-time security chatter analysis |
-| **[uploadserver2](https://github.com/ben-slates/uploadserver2)** | Network Systems | Secure, self-hosted HTTP/2 file transport server featuring authenticated streaming, remote console sync, and Cloudflare Tunnel support |
-| **[esp32_NAT_router](https://github.com/ben-slates/esp32_NAT_router)** | Embedded & Hardware Security | ESP32-based portable micro-router firmware facilitating covert field deployment and packet redirection |
-| **[Crypto_Guard](https://github.com/ben-slates/Crypto_Guard)** | Cryptography & Security | Security toolkit providing cryptographic validation, file hashing, cipher operations, and payload protection |
-| **[CNN_EMNIST_VISUALIZATION](https://github.com/ben-slates/CNN_EMNIST_VISUALIZATION)** | Deep Learning & AI | Deep learning CNN models on MNIST/EMNIST with interactive Streamlit drawing and real-time prediction web app |
-| **[language-encrypter](https://github.com/ben-slates/language-encrypter)** | Cryptographic Obfuscation | Text encryption and algorithmic cipher encoding tool for secure communication |
-
----
-
-## Security Arsenal & Tooling
-
-<div align="center">
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
-  <img src="https://img.shields.io/badge/BloodHound-CC0000?style=for-the-badge" alt="BloodHound">
-  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge" alt="Nmap">
-  <img src="https://img.shields.io/badge/Evil--WinRM-000000?style=for-the-badge" alt="Evil-WinRM">
-</p>
-
-</div>
-
----
-
-## Tech & Languages Stack
-
-<div align="center">
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-</p>
-
-</div>
-
----
-
-## Practical Security & CTFs
-
-Active participant on **Hack The Box** and practical cyber training labs:
-
-`Web Security` • `Active Directory Exploitation` • `Pivoting & Tunnels` • `Post-Exploitation` • `Privilege Escalation` • `SOC Triage`
-
----
-
-
-## Unified Cyberdeck Architecture
-
-This portfolio delivers a unified, zero-friction responsive Cyberdeck experience across all client devices with zero external framework overhead:
-
-### Immediate Access (No Login Barrier)
-- Instant loading across all viewports without artificial gatekeeping or passwords.
-- Streamlined cyber-glass navigation with instant section anchors and sticky quick-nav bar.
-
-### Responsive Viewports
-- **Desktop Mode (> 768px)**: Expansive wide-screen Cyberdeck layout with multi-column Bento grids, illuminated glass panels, and interactive project cards.
-- **Mobile Mode (<= 768px)**: Compact, touch-optimized cyber-glassmorphic interface with single-column flow and one-tap access.
-
-### Interactive Cyber Terminal Console
-- Embedded directly on the page and quick-focused via shortcut (``` ` ``` / `~`) or navbar trigger, with live one-click execution chips (`whoami`, `tools`, `exploits`, `matrix-ad`, `certs`, `help`, `clear`).
-- Full interactive command-line interface supporting system queries, project navigation, skill audits, and matrix visuals.
-
-### Dynamic Features
-- **Ambient Matrix Rain Canvas**: Toggleable background streaming digital glyph rain (`[ MATRIX: ON/OFF ]`).
-- **Interactive Weaponized Arsenal**: Filterable project crates with 1-click clipboard clone command copying (`git clone ...`).
-- **Tactical Attack Matrix**: Structured domain breakdown covering Active Directory dominance, C2 telemetry, exploit dev, and client DSP engineering.
-
----
-
-## Terminal Command Cheatsheet
-
-When accessing the interactive Cyber Terminal console, the following commands are available:
-
-| Command | Description |
-| :--- | :--- |
-| `help` | Lists all available terminal commands |
-| `whoami` | Displays profile information and security background |
-| `projects` | Lists featured engineering & research projects |
-| `skills` / `tools` | Outputs offensive security toolkit and competencies |
-| `certs` | Lists verified certifications and lab accomplishments |
-| `cat <file>` | Reads the content of a file from the virtual file system |
-| `ls [-la]` | Lists directories and files in current working path |
-| `cd <path>` | Changes current directory in virtual file system |
-| `clear` | Clears the terminal buffer |
-| `matrix` | Toggles animated digital rain background |
-| `neofetch` | Displays Kali Linux system specifications and ASCII art |
-| `get resume.pdf` | Downloads official Curriculum Vitae (PDF) |
-| `uname -a` | Prints Linux kernel release and system telemetry |
-
----
-
-## Certifications & Verified Labs
-
-- **Hack The Box** -- *Mythical Machine* (`HTBCERT-3620BFA7E0`)
-- **Hack The Box** -- *Puppet Machine* (`HTBCERT-D149A5DFAD`)
-- **Cisco Networking Academy** -- *Getting Started with Cisco Packet Tracer*
-- **Cisco Networking Academy** -- *Introduction to Cybersecurity*
-
-*(All PDF certificates are included in the repository under [`certs/`](./certs))*
-
----
-
-## Project Structure
+From this directory, start a static server:
 
 ```bash
-benslates/
-├── index.html          # Core single-page application (Unified Cyberdeck HUD + Terminal Modal)
-├── me.jpeg             # Profile avatar asset
-├── favicon.svg         # SVG vector favicon
-├── icon.png            # Apple touch & high-DPI icon
-├── resume.pdf          # Official resume (PDF)
-├── certs/              # Verified certification and lab credentials
-│   ├── Mythical.pdf
-│   ├── Puppet.pdf
-│   ├── Getting_Started_with_Cisco_Packet_Tracer.pdf
-│   └── Introduction_to_Cybersecurity.pdf
-├── BRAND.md            # Brand usage and trademark attribution policy
-├── README.md           # Project documentation and architectural overview
-└── LICENSE             # MIT License
-```
-
----
-
-## Quick Start (Local Setup)
-
-Clone the repository and serve with any local HTTP server:
-
-```bash
-# Clone the repository
-git clone https://github.com/ben-slates/benslates.git
-
-# Navigate to project directory
-cd benslates
-
-# Launch local server using Python 3
 python3 -m http.server 8080
-
-# Or using Node.js npx
-npx serve .
 ```
 
-Open your browser and navigate to `http://localhost:8080`.
+Open <http://localhost:8080>. External Google Fonts and the public GitHub API are optional; repository links and a local fallback remain available when either service is unreachable.
 
----
+## Deploy
 
-## Author
+Deploy the repository as a static site with `index.html` as the entry point. The included `_headers` uses Netlify-style syntax and provides a restrictive Content Security Policy and baseline security headers. For other hosts, translate those headers into the host's configuration. Enable HSTS only after HTTPS is confirmed for the deployment and all relevant subdomains. Update the canonical URLs, OG URLs, sitemap, and CSP frame allowlist if the production domain or website previews change.
 
-**Benjamin Andrew Slates**  
-*Cybersecurity Specialist & Offensive Red Teamer*  
-Active at **Rynex Security**
+## Structure
 
-- Website: [benslates.xyz](https://benslates.xyz)
-- LinkedIn: [Profile](https://linkedin.com/in/ben-slates)
-- GitHub: [@ben-slates](https://github.com/ben-slates)
-- Email: [hello@benslates.xyz](mailto:hello@benslates.xyz)
+```text
+index.html                  Page content, metadata, and structured data
+styles.css                  Responsive visual system and reduced-motion behavior
+app.js                      Navigation, terminal, filters, GitHub metadata, previews
+public/images/profile/      Optimized WebP portfolio portraits
+public/resume/resume.pdf    Existing resume (source copy remains at repository root)
+public/icons/favicon.svg    BAS favicon
+certs/                      Existing learning certificates
+graph.html                  Existing interactive knowledge graph
+```
 
----
+The root source portraits are preserved. `hero.webp` derives from the transparent `hero.png`; the about and full-body images retain their source backgrounds and original pixels. They are not AI-generated or facially retouched.
 
-## License & Brand Usage
+## Integrations and known limits
 
-- **Code & Assets**: Licensed under the [MIT License](./LICENSE).
-- **Brand & Identity**: The name **benslates** and associated identity assets are protected under the [Brand Usage Policy](./BRAND.md).
+- Public repository metadata is fetched directly from GitHub's unauthenticated API, cached in browser storage for six hours, and limited to the seven selected owned repositories. A local verified-link fallback is rendered if the API is unavailable. No token is used or exposed.
+- Live website previews are actual lazy-loaded iframe content. Sites can deny framing using CSP or `X-Frame-Options`; the portfolio does not bypass those restrictions, and each site has a direct link.
+- Contact is an honest `mailto:` alternative. No message-delivery backend is configured, so the site does not claim to submit or deliver form messages.
+- The original static-site deployment has no server runtime. Contact API, server-side rate limiting, and host-level response headers beyond the included Netlify-style `_headers` require deployment infrastructure.
 
-<div align="center">
+## Quality checks
 
-### Build • Break • Understand
+No framework build or dependency audit applies because this project has no package manifest or third-party runtime dependencies. Check JavaScript syntax with `node --check app.js`; preview the site with the local server above. Browser rendering, screen-reader testing, Lighthouse scores, and deployment response headers must be measured on the final deployed host; they are not claimed as measured here.
 
-<sub>the quieter you become, the more you are able to hear</sub>
+## Verified profiles
 
-</div>
+- Website: <https://benslates.xyz>
+- GitHub: <https://github.com/ben-slates>
+- LinkedIn: <https://linkedin.com/in/ben-slates>
+- Email: <hello@benslates.xyz>
+- Built websites: <https://quizclubuaf.online>, <https://rynexsecurity.com>, <https://atiuaf.com>
