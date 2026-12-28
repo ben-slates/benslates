@@ -52,4 +52,4 @@ No framework build or dependency audit applies because this project has no packa
 - LinkedIn: <https://www.linkedin.com/in/ʙᴇɴᴊᴀᴍɪɴ-ᴀɴᴅʀᴇᴡ-ꜱʟᴀᴛᴇꜱ-a2a0b7213/>
 - Discord: <https://discord.com/users/855313876983611439>
 - Email: <hello@benslates.xyz>
-- Built websites: <https://quizclubuaf.online>, <https://rynexsecurity.com>, <https://atiuaf.com>
+- Built websites: <https://quizclubuaf.online>, <https://rynexsecurity.com>, <https://atiuaf.com>, <https://www.fyslstudio.com/>
