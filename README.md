@@ -1,6 +1,6 @@
 # Benjamin Andrew Slates — Portfolio
 
-A responsive, static personal portfolio for Benjamin Andrew Slates. It uses semantic HTML, CSS, and a small vanilla JavaScript file; no package installation or build step is required.
+A responsive static portfolio positioning Benjamin Andrew Slates primarily as a Red Teamer and offensive security professional, with software development as complementary expertise. It uses semantic HTML, CSS, and a small vanilla JavaScript file; no package installation or build step is required.
 
 ## Run locally
 
@@ -14,14 +14,14 @@ Open <http://localhost:8080>. External Google Fonts and the public GitHub API ar
 
 ## Deploy
 
-Deploy the repository root as a static site. `vercel.json` explicitly publishes the root directory, routes `/` to `index.html`, and sets security headers. The included `_headers` supplies equivalent Netlify-style headers. In Vercel, set **Root Directory** to the directory containing `index.html` (the repository root), use the **Other** framework preset, and leave the build command empty. Enable HSTS only after HTTPS is confirmed for the deployment and all relevant subdomains. Update the canonical URLs, OG URLs, sitemap, and CSP frame allowlist if the production domain or website previews change.
+Deploy the repository root as a static site. `vercel.json` explicitly publishes the root directory, routes `/` to `index.html`, and sets security headers. The included `_headers` supplies equivalent Netlify-style headers. In Vercel, set **Root Directory** to the directory containing `index.html` (the repository root), use the **Other** framework preset, and leave the build command empty. Enable HSTS only after HTTPS is confirmed for the deployment and all relevant subdomains. Update the canonical and social-sharing URLs if the production domain changes.
 
 ## Structure
 
 ```text
 index.html                  Page content, metadata, and structured data
 styles.css                  Responsive visual system and reduced-motion behavior
-app.js                      Navigation, terminal, filters, GitHub metadata, previews
+app.js                      Navigation, terminal, separate project filters, GitHub metadata
 public/images/profile/      Optimized WebP portfolio portraits
 public/resume/resume.pdf    Existing resume (source copy remains at repository root)
 public/icons/               Uploaded BAS logo, favicon, touch, PWA, and maskable icons
@@ -35,7 +35,7 @@ The root source portraits are preserved. `hero.webp` derives from the transparen
 
 ## Integrations and known limits
 
-- Public repository metadata is fetched directly from GitHub's unauthenticated API, cached in browser storage for six hours, and limited to the seven selected owned repositories. A local verified-link fallback is rendered if the API is unavailable. No token is used or exposed.
+- Public repository metadata is fetched directly from GitHub's unauthenticated API, cached in browser storage for six hours, and limited to eleven selected owned repositories grouped into Red Team/security and software development projects. A local fallback is rendered if the API is unavailable. No token is used or exposed.
 - Websites are shown in a responsive table with direct links. No embedded previews or iframe permissions are used.
 - The PWA manifest and service worker enable installation and an offline fallback for the cached portfolio, portraits, icons, and resume. HTTPS (or localhost for development) is required for service workers.
 - Contact is an honest `mailto:` alternative. No message-delivery backend is configured, so the site does not claim to submit or deliver form messages.
