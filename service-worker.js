@@ -1,4 +1,4 @@
-const CACHE_NAME='bas-portfolio-v4';
+const CACHE_NAME='bas-portfolio-v5';
 const CORE_ASSETS=[
  './','./index.html','./styles.css','./app.js','./manifest.webmanifest',
  './public/icons/bas-logo.png','./public/icons/favicon-48.png',

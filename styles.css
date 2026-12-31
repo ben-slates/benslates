@@ -146,3 +146,33 @@ footer p,footer>span{font-size:11px;color:#aaa7ad}.back-top{font-size:10px}
 }
 @media(max-width:430px){.hero h1{font-size:clamp(39px,10.2vw,44px)}.hero-cta{gap:16px}.hero-cta .text-link{padding-top:12px}.hero-meta{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.js-motion .reveal{opacity:1;transform:none;transition:none}.hero-visual>img{transition:none}}
+
+/* Interaction clarity and touch-friendly controls. */
+.filter-summary{margin:-7px 0 15px;color:#b4b1b7;font:11px/1.5 var(--mono);letter-spacing:.02em}
+.filter{min-height:44px;cursor:pointer}
+.filter.active:hover{color:#111216;border-color:#fff;background:#fff}
+.menu-toggle{min-width:44px;min-height:44px;align-items:center;justify-content:center;cursor:pointer}
+.menu-toggle[aria-expanded="true"] i:first-child{transform:translateY(3px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] i:last-child{transform:translateY(-3px) rotate(-45deg)}
+.menu-toggle i{transition:transform .2s var(--ease)}
+.button{background:#c21e2b;color:#fff}.button:hover{background:#a91925}
+.project-link,.text-link,.timeline-item>a,.contact-links a,.back-top{display:inline-flex;align-items:center;min-height:44px}
+.project-link{gap:5px}.project-link span{color:#ff777d}
+.terminal-top button,.terminal-hint button{min-width:44px;min-height:44px;cursor:pointer}
+.terminal-top{height:48px}.terminal-top button{padding:0 8px;font-size:10px}
+#terminal-form{gap:8px;align-items:center;padding:0 12px 12px 16px}
+#terminal-input{height:44px;padding:0 8px;border:1px solid #3a383e;border-radius:2px;color:#f1f0ef;font-size:16px}
+#terminal-input:focus-visible{outline:2px solid #ff777d;outline-offset:2px}
+.terminal-submit{min-width:52px;min-height:44px;border:1px solid #52454a;background:#1c191d;color:#f1f0ef;font:11px var(--mono);cursor:pointer;transition:background .2s,border-color .2s}
+.terminal-submit:hover{background:#2c2023;border-color:#ff777d}
+.terminal-output{overflow-wrap:anywhere}.contact-links a{padding:0 4px}
+.terminal-layout>*{min-width:0}.terminal-box{min-width:0}.terminal-output{word-break:break-word}
+@media(max-width:760px){
+ .nav nav{max-height:calc(100dvh - 64px);overflow-y:auto}
+ .nav nav a{min-height:44px;display:flex;align-items:center}
+ .filter-summary{font-size:11px}.project-footer{align-items:center}
+ .project-card .project-link{font-size:13px}.contact-links{gap:6px 16px}
+ .terminal-layout{grid-template-columns:minmax(0,1fr)}
+ .website-table thead{left:0;top:auto;white-space:nowrap}
+}
+@media(max-width:380px){.brand-name{letter-spacing:.05em}.hero-cta{gap:8px 16px}.terminal-output,#terminal-form{font-size:11px}}
