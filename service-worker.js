@@ -1,6 +1,6 @@
-const CACHE_NAME='bas-portfolio-v5';
+const CACHE_NAME='bas-portfolio-v6';
 const CORE_ASSETS=[
- './','./index.html','./styles.css','./app.js','./manifest.webmanifest',
+ './','./index.html','./styles.css','./motion.css','./app.js','./motion.js','./public/vendor/gsap/gsap.min.js','./public/vendor/gsap/ScrollTrigger.min.js','./manifest.webmanifest',
  './public/icons/bas-logo.png','./public/icons/favicon-48.png',
  './public/icons/apple-touch-icon.png','./public/icons/pwa-192.png','./public/icons/pwa-512.png',
  './public/icons/pwa-maskable-192.png','./public/icons/pwa-maskable-512.png',

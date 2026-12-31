@@ -1,0 +1,32 @@
+/* Motion never gates content or navigation. */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 180ms; }
+
+  /* GSAP owns reveal transforms; the fallback remains fully visible. */
+  .js-motion .reveal { opacity: 1; transform: none; transition: none; }
+
+  .nav nav a { position: relative; }
+  .nav nav a:not(.active)::before {
+    content: ''; position: absolute; left: 0; right: 0; bottom: -10px;
+    height: 1px; background: #ff626a; transform: scaleX(0); transform-origin: left;
+    transition: transform 220ms ease;
+  }
+  .nav nav a:hover::before, .nav nav a:focus-visible::before { transform: scaleX(1); }
+  .button span, .project-link span, .website-link span { transition: transform 220ms ease; }
+  .button:hover span, .project-link:hover span, .website-link:hover span { transform: translate(3px,-3px); }
+  .project-card, .expert-card, .tech-item { transition: background 220ms ease, border-color 220ms ease, transform 220ms ease; }
+  .filter, .terminal-submit { transition: color 180ms ease, background 180ms ease, border-color 180ms ease, transform 180ms ease; }
+  .filter:active, .terminal-submit:active { transform: scale(.98); }
+
+  .vault-page .top-titlebar, .vault-page .vault-statusbar { animation: vault-arrive 450ms ease-out both; }
+  .vault-page .obs-btn, .vault-page .hud-btn, .vault-page .f-pill, .vault-page .return-link {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  }
+  .vault-page :is(.obs-btn,.hud-btn,.f-pill):active { transform: scale(.96); }
+  @keyframes vault-arrive { from { opacity: .8; } to { opacity: 1; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  .vault-page *, .vault-page *::before, .vault-page *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
